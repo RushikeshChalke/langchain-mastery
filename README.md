@@ -23,8 +23,8 @@ My journey to mastering LangChain - RAG, Agents, and Production AI
 ### ✅ Phase 0: Setup (Week 0)
 - [x] GitHub repository created
 - [x] Folder structure organized
-- [ ] Development environment ready
-- [ ] First "Hello LangChain" program
+- [x] Development environment ready
+- [x ] First "Hello LangChain" program
 
 ### 📚 Phase 1: Foundations (Week 1-2)
 - [ ] Understanding LLMs and APIs
@@ -82,7 +82,10 @@ My journey to mastering LangChain - RAG, Agents, and Production AI
 **Day 1 - Feb 27, 2026**
 - Created GitHub repository
 - Set up folder structure
-- Status: In progress
+- Status: setup complete
+- Installed LangChain and dependencies
+- Wrote first working program
+- Status: ✅ Setup complete
 
 ---
 
